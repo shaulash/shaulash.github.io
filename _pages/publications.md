@@ -7,6 +7,15 @@ permalink: /publications/
 
 ### My [Google Scholar profile](https://scholar.google.com/citations?user=ChQURKcAAAAJ) has a complete list of publications.
 
+## PhD Thesis
+
+**Ashkenazi, S.** (2026). *Deploying Social Robots for Multilingual Accessibility: Supporting Newcomers and Staff 
+in Public Service Spaces*. PhD Thesis, University of Glasgow.
+
+**Supervisors**: Dr. Mary-Ellen Foster, Prof. Jane Stuart-Smith, and Prof. Gabriel Skantze (KTH).
+
+**DOI**: [10.5525/gla.thesis.86078](https://doi.org/10.5525/gla.thesis.86078)
+
 ## Conference Proceedings
 
 **Ashkenazi, S.**, Srour-Zreik, R., Skantze, G., Stuart-Smith, J., and Foster, M.E. (2026). 
