@@ -20,4 +20,10 @@ Please cite the above publication when using this translation.
 [\[Read Full Paper\]](https://doi.org/10.1007/978-981-95-2382-5_7)
 [\[Download Questionnaire in Arabic\]](https://shaulashkenazi.com/resources/2025_NARS_Questionnaire_in_Arabic.pdf)
 
+The original English version of the questionnaire can be found in: <BR/>
+Nomura, T., Suzuki, T., Kanda, T., & Kato, K. (2006). 
+Measurement of negative attitudes toward robots. Interaction Studies. 
+Social Behaviour and Communication in Biological and Artificial Systems, 7(3), 437-454.
+DOI: [10.1075/is.7.3.14nom](https://doi.org/10.1075/is.7.3.14nom)
+
 
