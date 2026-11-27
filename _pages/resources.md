@@ -11,7 +11,7 @@ permalink: /resources/
 Translation by Dr. Rawan Srour-Zreik
 
 This Arabic version of the questionnaire was developed and published in: <BR/>
-Ashkenazi, S., Srour-Zreik, R., Skantze, G., Stuart-Smith, J. and Foster, M.E., 2025, September. 
+Ashkenazi, S., Srour-Zreik, R., Skantze, G., Stuart-Smith, J., & Foster, M. E. (2025). 
 Participatory design for Human-Robot interaction with Syrian refugees and asylum seekers. 
 In _International Conference on Social Robotics_ (pp. 92-105). Singapore: Springer Nature Singapore.
 
