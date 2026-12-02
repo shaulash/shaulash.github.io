@@ -21,6 +21,11 @@ I am currently expanding my research into human-robot interaction for children w
 <img style="border:1px solid #000000" src="images/arcadia.png" width="450">
 <BR/>
 
+<BR/>
+<img style="border:1px solid #000000" src="images/puglia.jpg" width="450">
+<BR/>
+
+
 Contact
 ------
 You can contact me at Shaul.Ashkenazi@unina.it
